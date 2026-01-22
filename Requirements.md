@@ -1,5 +1,3 @@
-# Requirements
-
 | **ID** | **Parent** | **Child** | **Text**                                                            | **Justification**                                                                      | Status |
 |--------|------------|-----------|---------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------|
 | 1      | RPM        | 4         | The device shall support in the collection of the respiratory rate. | Objective                                                                              | Open   |
