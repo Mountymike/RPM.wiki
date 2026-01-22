@@ -1,1 +1,0 @@
-Help calculate the resperations per minute in stressfull situations and offload the mental task of tracking time, freeing up mental load to identify each in- and expiration.
