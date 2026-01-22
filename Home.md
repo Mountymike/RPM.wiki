@@ -2,30 +2,29 @@
 
 **Status:** Active Development | **License:** Apache 2.0 | **Hardware:** ATtiny1614
 
-      .==============.
-     // _____()_____ \\
-    ||[10:08:59 AF:12]|| 
-    || `------------' ||
-    ||                ||
-    ||    .--.        ||
-    ||   (    )  (O)  ||  
-    ||    `--'        ||      
-    ||                ||
-     \\              //
-      `=============='
+Hi, i want to build a device that can calculate the respirations per minute in stressful situations and offload the mental task of tracking time, freeing up mental load to identify each in- and expiration.
+
+This is how the device might look like:
+
+                     .==============.
+                    // _____()_____ \\
+          Clock -> ||[10:08:59 AF:12]|| <- Respiratory Rate
+                   || `------------' ||
+                   ||                ||
+                   ||    .--.        ||
+ Primary Button -> ||   (    )  (O)  || <- Secondary Button 
+                   ||    `--'        ||      
+                   ||                ||
+                    \\              //
+                     `======##======'
 
 
-## [Objective](https://github.com/Mountymike/RPM/wiki/Objective)
+## [Requirements](https://github.com/Mountymike/RPM/wiki/Requirements)
 Help calculate the resperations per minute in stressfull situations and offload the mental task of tracking time, freeing up mental load to identify each in- and expiration.
 
-## Technical
+## [Mechanical](https://github.com/Mountymike/RPM/wiki/Mechanical)
 
-### Mechanical
+## [Electrical](https://github.com/Mountymike/RPM/wiki/Electrical)
 
-### Electrical
+## [Software](https://github.com/Mountymike/RPM/wiki/Software)
 
-### Software
-
-## Disclaimer
-This primarily is a learning experience for me with limitid scope creep potential.
-I am not an expert, i'm just tinkering form myself.
