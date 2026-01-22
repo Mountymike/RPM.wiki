@@ -6,17 +6,17 @@ Hi, i want to build a device that can calculate the respirations per minute in s
 
 This is how the device might look like:
 
-                     .==============.
-                    // _____()_____ \\
-          Clock -> ||[10:08:59 AF:12]|| <- Respiratory Rate
-                   || `------------' ||
-                   ||                ||
-                   ||    .--.        ||
- Primary Button -> ||   (    )  (O)  || <- Secondary Button 
-                   ||    `--'        ||      
-                   ||                ||
-                    \\              //
-                     `======##======'
+                         .==============.
+                        // _____()_____ \\
+              Clock -> ||[10:08:59 AF:12]|| <- Respiratory Rate
+                       || `------------' ||
+                       ||                ||
+                       ||    .--.        ||
+     Primary Button -> ||   (    )  (O)  || <- Secondary Button 
+                       ||    `--'        ||      
+                       ||                ||
+                        \\              //
+                         `======##======'
 
 
 ## [Requirements](https://github.com/Mountymike/RPM/wiki/Requirements)
